@@ -1,0 +1,461 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.box{
+    height: 100%;
+    width: 90%;
+    padding: 30px;
+    border-radius: 20px;
+    margin: 10px;
+}
+#layout{
+    background-color: rgb(240, 236, 230);
+    width: max-content;
+}
+svg{
+    color:rgb(46, 84, 63);
+}
+#look{
+color:rgb(46, 84, 63);
+}
+#img{
+    /* padding-bottom: 0px; */
+    /* margin-bottom: 9px; */
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    margin-top: 10px;
+}
+.head-one{
+    padding: 5px;
+    border-bottom: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    color:rgb(46, 84, 63);
+}
+.color{
+    height: 30px;
+    width: 70px;
+    background-color: blanchedalmond;
+}
+.collection{
+    display: flex;
+    gap: 50px;
+    padding: 50px;
+}
+.section{
+    height: 150px;
+    width: 150px;
+    /* background-color: antiquewhite; */
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: -3px 0px 2px 2px gray;
+}
+.task{
+    height: 100%;
+    width: 95%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.task-box{
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+    padding: 30px;
+}
+/* .count1,.count2,.count3{
+    height: 120px;
+    width: 300px;
+    background-color: burlywood;
+} */
+.count1{
+    height: 90px;
+    width: 300px;
+    border: 1px solid rgb(140, 232, 140);
+    box-shadow: 0px 6px 1px rgb(168, 246, 168);
+    padding: 10px;
+    border-radius: 20px;
+    color:rgb(46, 84, 63);
+
+}
+
+.count2{
+    height: 90px;
+    width: 300px;
+    border: 1px solid rgb(79, 206, 248);
+    box-shadow: 0px 6px 1px rgb(158, 225, 248);
+    border-radius: 20px;
+    padding: 10px;
+    /* background-color: burlywood; */
+    color:rgb(46, 84, 63);
+
+}
+.count3{
+    height: 90px;
+    width: 300px;
+    border: 1px solid rgb(250, 158, 189);
+    box-shadow: 0px 6px 1px rgb(250, 158, 189);
+    border-radius: 20px;
+    padding: 10px;
+    color:rgb(46, 84, 63);
+
+    /* background-color: burlywood; */
+}
+/* .num{
+    padding-bottom: 20px;
+} */
+.attendance{
+     height: 100%;
+    width: 100%;
+    padding: 30px;
+}
+.head-three{
+    padding: 5px;
+    border-bottom: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+}
+.att{
+    color:rgb(46, 84, 63);
+}
+.small{
+    height: 25px;
+    width: 45px;
+    background-color: green;
+    border:  2px solid rgb(227, 233, 62);
+    padding: 2px;
+    border-radius: 8px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: -2px -2px 2px rgb(227, 233, 62);
+}
+.small1{
+    height: 25px;
+    width: 45px;
+    /* background-color: aquamarine; */
+    border: 2px solid rgb(227, 233, 62) ;
+    border-radius: 8px;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: -2px -2px 2px rgb(227, 233, 62);
+    background-color: white;
+}
+.two{
+    padding-right: 40px;
+    display: flex;
+    gap: 30px;
+}
+.new{
+    padding: 5px;
+    border-bottom: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    color:rgb(46, 84, 63);
+}
+.both{
+    height: 100%;
+    width: 100%;
+    padding: 30px;
+}
+.boxes{
+    display: flex;
+    border-bottom: 2px solid gray;
+    padding: 4px;
+}
+.round{
+    border: 2px solid brown;
+    border-radius: 50%;
+    background-color: brown;
+    padding: 10px;
+    margin: 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 18px;
+    /* height: 30px; */
+}
+.connect{
+    padding-left: 5px;
+    padding: 10px;
+    color: gray;
+}
+.leave-head{
+    flex-basis: 48%;
+    color:rgb(46, 84, 63);
+    background-color: whitesmoke;
+    border-radius: 20px;
+}
+.leave-body{
+    flex-basis: 48%;
+    color:rgb(46, 84, 63);
+    background-color:whitesmoke;
+    border-radius: 20px;
+}
+.heading{
+    border-bottom: 2px solid black;
+    margin-left: 15px;
+    margin-right: 15px;
+    padding: 10px;
+    color:rgb(46, 84, 63);
+}
+.join-one{
+    padding: 5px;
+    height: 100vh;
+    width: 100vw;
+    gap: 10px;
+    display: flex;
+    /* justify-content: center; */
+}
+.total{
+     height: 100%;
+    width: 100%;
+    padding: 30px;
+    
+}
+.calendar{
+     height: 100vh;
+    width: 100%;
+    padding: 30px;
+}
+.calendar-head{
+     padding: 5px;
+    border-bottom: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    color:rgb(46, 84, 63);
+}
+.three-box{
+    display: flex;
+    justify-content: space-between;
+}
+.new-one{
+    display: flex;
+    padding: 5px;
+}
+.added-one{
+     border: 2px solid gray;
+     padding: 3px;
+     border-radius: 5px;
+     width: 60px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     color: gray;
+     cursor: pointer;
+}
+.new-two{
+    padding: 10px;
+}
+.new-three{
+  display: flex;
+  padding: 5px;
+}
+.create-one1{
+    border: 2px solid gray;
+     padding: 3px;
+     border-radius: 5px;
+     width: 60px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     color: gray;
+     background-color: gainsboro;
+     cursor: pointer;
+}
+.create-one{
+    border: 2px solid gray;
+     padding: 3px;
+     border-radius: 5px;
+     width: 60px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     color: gray;
+     cursor: pointer;
+}
+#table{
+    height: 30%;
+    width: 100%;
+    margin-top: 10px;
+}
+#sunmoon{
+    padding: 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    border: 2px solid black;
+    width: 70px;
+    border-radius: 12px;
+    background: linear-gradient(to right,yellow,yellow,green);
+    font-size: 15px;
+}
+#btn{
+    outline: none;
+    border: none; 
+    width: 35px;
+    border-radius: 8px;
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#btn1{
+    outline: none;
+    border: none; 
+    width: 35px;
+    background-color: white;
+    padding: 2px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#cale{
+    /* padding: 3px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* gap: 5px; */
+    border: 2px solid black;
+    /* width: 70px; */
+    border-radius: 12px;
+}
+#btn-new{
+    outline: none;
+    border: none; 
+    width: 35px;
+    border-radius: 8px;
+    background-color: yellow;
+    padding: 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#btn-new1{
+    outline: none;
+    border: none; 
+    width: 35px;
+    background-color: white;
+    padding: 2px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dashboard{
+    height: 100vh;
+    width: 100vw;
+    display: grid;
+    grid-template-areas: 
+    "layout profile task attendance "
+    "layout holiday leave calendar ";
+    grid-template-columns:1fr 1fr 1fr 1fr;
+    grid-template-rows: auto;
+}
+
+#layout{
+    grid-area: layout;
+}
+#profile{
+    grid-area: profile;
+}
+#leave{
+    grid-area: leave;
+}
+#calendar{
+    grid-area: calendar;
+}#attendance{
+    grid-area: attendance;
+}
+#holiday{
+    grid-area: holiday;
+}
+#task{
+    grid-area: task;
+}
+/* #home{
+    background-color: antiquewhite;
+} */
+a{
+    font-size: 30px;
+    /* display: flex;
+    flex-direction: column; */
+    gap: 5px;
+    padding: 5px;
+}
+/* @media screen and (max-width:1400px){
+.attendance,
+.task,
+.calendar,
+.total,
+.box,
+.join-one {
+    height: 100vh;
+    width: 100vw;
+    padding: 30px;
+}
+.dashboard{
+    display: grid;
+    grid-template-areas: 
+    "profile task attendance home"
+    "holiday leave calendar home";
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 2fr 2fr;
+}
+#home{
+    grid-area: home;
+}
+#profile{
+    grid-area: profile;
+}
+#leave{
+    grid-area: leave;
+}
+#calendar{
+    grid-area: calendar;
+}#attendance{
+    grid-area: attendance;
+}
+#holiday{
+    grid-area: holiday;
+}
+#task{
+    grid-area: task;
+}
+#home{
+    background-color: antiquewhite;
+
+}
+} */
+ .max{
+    height: max-content;
+    width: 100%;
+    background-color: rgb(246, 246, 246);
+    border-radius: 20px;
+    box-shadow: 2px 1px 1px gray;
+    padding: 10px;
+ }
+  .full{
+    height: max-content;
+    width: 100%;
+    background-color: rgb(246, 246, 246);
+    border-radius: 20px;
+    box-shadow: 2px 1px 1px gray;
+    padding: 10px;
+ }
