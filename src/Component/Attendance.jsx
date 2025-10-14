@@ -32,7 +32,7 @@ const Attendance = () => {
           <h3 className='att'><span><BiSolidUserRectangle /></span>Attendance</h3>
         </div>
         <div className="two">
-            <button className="small1" onClick={() => setSeries(data1)}>1W</button>
+          <button className="small1" onClick={() => setSeries(data1)}>1W</button>
           <button className="small" onClick={() => setSeries(data2)}>3m</button>
           <button className="small">6m</button>
           <button className="small">9m</button>

@@ -36,8 +36,7 @@ const Profile = () => {
   }
   return (
     <>
-    
-         <div className="box" id='profile'style={{backgroundColor:btn?"white":"black",
+         <div className="box" id='profile' style={{backgroundColor:btn?"white":"black",
               color:btn?"rgb(46, 84, 63)":"white",
               }}>
             <div className="head-one"
@@ -55,7 +54,7 @@ const Profile = () => {
               }}><AiFillThunderbolt /></span>Quick Access</h3>
               {/* <p id='sunmoon'><button id='btn'><span><LuSunMedium /></span></button><button id='btn1'><span><GoMoon /></span></button></p> */}
               {/* <button id='sunmoon'><span><LuSunMedium /></span><span><GoMoon /></span></button> */}
-              <button id='sunmoon' onClick={rotate} style={{cursor:"pointer"}}>{btn?"🌞":"🌙"}</button>
+              <button  id='sunmoon' onClick={rotate} style={{cursor:"pointer"}}>{btn?"🌞":"🌙"}</button>
             </div>
             <div className="collection" style={{backgroundColor:btn?"white":"black",
               color:btn?"rgb(46, 84, 63)":"white",
@@ -64,17 +63,12 @@ const Profile = () => {
               color:btn?"white":"rgb(46, 84, 63)",
               boxShadow:btn?"box-shadow: -3px 0px 2px 2px gray":"box-shadow: -3px 0px 2px 2px white",
               }}>
-                    <span style={{fontSize:"40px"}}><FaUser /></span>
-                    <h4 id='look' >Profile</h4>
-              </div>
-              <div className="section" onClick={navuCalendar}>
-                <span style={{fontSize:"40px"}}><MdCalendarMonth /></span>
-                <h4 id='look'>Calendar</h4>
-              </div>
-              <div className="section" onClick={navuHoliday}><span style={{fontSize:"40px"}} ><FaBuildingUser /></span><h4 id='look'>Holiday</h4></div>
-              <div className="section" onClick={navuLeave}><span style={{fontSize:"40px"}}><FaFileAlt /></span><h4 id='look'>Leave</h4></div>
-              <div className="section" onClick={navuTask}><span style={{fontSize:"40px"}}><BiSolidUserDetail /></span><h4 id='look'>Task</h4></div>
-              <div className="section" onClick={navuReport}><span style={{fontSize:"40px"}}><FaUsersCog /></span><h4 id='look'>My Report</h4></div>
+              <span style={{fontSize:"30px"}}><FaUser /></span><h4 id='look' >Profile</h4></div>
+              <div className="section" onClick={navuCalendar}><span style={{fontSize:"30px"}}><MdCalendarMonth /></span><h4 id='look'>Calendar</h4></div>
+              <div className="section" onClick={navuHoliday}><span style={{fontSize:"30px"}} ><FaBuildingUser /></span><h4 id='look'>Holiday</h4></div>
+              <div className="section" onClick={navuLeave}><span style={{fontSize:"30px"}}><FaFileAlt /></span><h4 id='look'>Leave</h4></div>
+              <div className="section" onClick={navuTask}><span style={{fontSize:"30px"}}><BiSolidUserDetail /></span><h4 id='look'>Task</h4></div>
+              <div className="section" onClick={navuReport}><span style={{fontSize:"30px"}}><FaUsersCog /></span><h4 id='look'>My Report</h4></div>
             </div>
           </div>
     </>

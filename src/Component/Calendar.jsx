@@ -13,23 +13,13 @@ const Calendar = () => {
         </div>
         <div className="three-box">
             <div className="new-one">
-                <div className="added-one">
-                    Today
-                </div>
-                <div className="added-one">
-                    Back
-                </div>
-                <div className="added-one">
-                    Next
-                </div>
+                <div className="added-one">Today</div>
+                <div className="added-one">Back</div>
+                <div className="added-one">Next</div>
             </div>
-            <div className="new-two">
-                September 2025
-            </div>
+            <div className="new-two">September 2025</div>
             <div className="new-three">
-                <div className="create-one1">
-                    Month
-                </div>
+                <div className="create-one1">Month</div>
                 <div className="create-one">Week</div>
                 <div className="create-one">Day</div>
                 <div className="create-one">Agenda</div>

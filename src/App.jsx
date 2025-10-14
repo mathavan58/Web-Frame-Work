@@ -15,7 +15,7 @@ function App() {
   return (
     <div className="main">
       <Router>
-        <Layout/>
+        <Layout/> 
         <Routes>
           <Route path='/' element={<Home />} />
           <Route path='/profile' element={<Profile />} />
@@ -24,6 +24,7 @@ function App() {
           <Route path='/holiday' element={<Holidays />} />
           <Route path='/leave' element={<Leave />} />
           <Route path='/calendar' element={<Calendar />} />
+          {/* <Route path='/layout' element={<Layout />} /> */}
         </Routes>
       </Router>
       {/* <Dashboard /> */}
